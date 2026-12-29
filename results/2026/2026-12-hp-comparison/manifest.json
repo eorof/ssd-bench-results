@@ -1,0 +1,71 @@
+{
+  "series": "2026-12-hp-comparison",
+  "testbed": "hp-i9-10900",
+  "fio": "3.43",
+  "source_archive": "hp-backup-20261219-2124",
+  "archive_member_prefix": "var/lib/ssd-benchmarks/",
+  "archives": [
+    {
+      "id": "hp-backup-20261218-1131",
+      "file": "hp-ssd-benchmarks.tar.gz",
+      "sha256": "cba4e26034fec59787973b900affc63e0b9d0035b7e2d8212d51a88d1ec0db5a",
+      "availability": "local backup"
+    },
+    {
+      "id": "hp-backup-20261219-2124",
+      "file": "hp-ssd-benchmarks.tar.gz",
+      "sha256": "a187bf9df1d1db84e4f84a0315bcf6896ed23ed8b47bed2edb8c634d478bb1a6",
+      "availability": "local backup"
+    }
+  ],
+  "configurations": {
+    "hp-2026-12-sm951": {
+      "primary": "20261215-225246/sm951",
+      "pts_followup": "20261215-225246/sm951",
+      "read_qd": "20261215-225246-qd/sm951/qd-summary.json",
+      "fsync": "20261215-225246-sm951-randwrite-fsync/sm951/0002-randwrite-4k-qd1-fsync/result.json",
+      "trace": "20261215-225246/sm951/0078-client-sequential-cache-trace/io_bw.1.log",
+      "trace_fio_result": "20261215-225246/sm951/0078-client-sequential-cache-trace/result.json"
+    },
+    "hp-2026-12-s4520": {
+      "primary": "20261215-225246/s4520",
+      "pts_followup": "20261215-225246/s4520",
+      "read_qd": "20261215-225246-qd/s4520/qd-summary.json",
+      "fsync": "20261215-225246-s4520-randwrite-fsync/s4520/0002-randwrite-4k-qd1-fsync/result.json",
+      "trace": "20261215-225246/s4520/0078-client-sequential-cache-trace/io_bw.1.log",
+      "trace_fio_result": "20261215-225246/s4520/0078-client-sequential-cache-trace/result.json"
+    },
+    "hp-2026-12-p41-plus": {
+      "primary": "20261215-225246/p41",
+      "pts_followup": "20261215-225246/p41",
+      "read_qd": "20261215-225246-p41-qd-standalone/p41/qd-summary.json",
+      "fsync": "20261215-225246-p41-randwrite-fsync/p41/0002-randwrite-4k-qd1-fsync/result.json",
+      "trace": "20261215-225246/p41/0078-client-sequential-cache-trace/io_bw.1.log",
+      "trace_fio_result": "20261215-225246/p41/0078-client-sequential-cache-trace/result.json"
+    },
+    "hp-2026-12-cisco-usb": {
+      "primary": "20261215-225246/cisco",
+      "pts_followup": "20261215-225246/cisco",
+      "read_qd": "20261215-225246-qd/cisco/qd-summary.json",
+      "fsync": "20261215-225246-cisco-randwrite-fsync/cisco/0002-randwrite-4k-qd1-fsync/result.json",
+      "trace": "20261215-225246/cisco/0061-client-sequential-cache-trace/io_bw.1.log",
+      "trace_fio_result": "20261215-225246/cisco/0061-client-sequential-cache-trace/result.json"
+    },
+    "hp-2026-12-cisco-sata": {
+      "primary": "20261218-cisco-sata-suite/cisco",
+      "pts_followup": "20261218-cisco-sata-pts-resume/cisco",
+      "read_qd": "20261218-cisco-sata-queue-depth/cisco/qd-summary.json",
+      "fsync": "20261218-cisco-sata-randwrite-fsync/cisco/0002-randwrite-4k-qd1-fsync/result.json",
+      "trace": "20261218-cisco-sata-suite/cisco/0078-client-sequential-cache-trace/io_bw.1.log",
+      "trace_fio_result": "20261218-cisco-sata-suite/cisco/0078-client-sequential-cache-trace/result.json"
+    },
+    "hp-2026-12-innodisk-usb": {
+      "primary": "20261218-innodisk-usb-suite-recovery/innodisk",
+      "pts_followup": "20261218-innodisk-usb-suite-recovery/innodisk",
+      "read_qd": "20261218-innodisk-usb-queue-depth-recovery/innodisk/qd-summary.json",
+      "fsync": "20261218-innodisk-usb-randwrite-fsync-recovery/innodisk/0002-randwrite-4k-qd1-fsync/result.json",
+      "trace": "20261218-innodisk-usb-suite-recovery/innodisk/0061-client-sequential-cache-trace/io_bw.1.log",
+      "trace_fio_result": "20261218-innodisk-usb-suite-recovery/innodisk/0061-client-sequential-cache-trace/result.json"
+    }
+  }
+}

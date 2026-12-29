@@ -1,0 +1,7 @@
+configuration_id,testbed_id,drive_id,model,capacity_gb,connection,series,standard_suite_status,summary
+hp-2026-12-sm951,hp-i9-10900,sm951,Samsung SM951 AHCI,256,PCIe 3.0 x4 AHCI,2026-12-hp-comparison,completed_with_skips,2026/2026-12-hp-comparison/summary.csv
+hp-2026-12-s4520,hp-i9-10900,s4520,Intel D3-S4520 M.2,480,SATA 6 Gb/s,2026-12-hp-comparison,completed,2026/2026-12-hp-comparison/summary.csv
+hp-2026-12-p41-plus,hp-i9-10900,p41-plus,Solidigm P41 Plus,512,PCIe 3.0 x4 NVMe,2026-12-hp-comparison,partial_primary,2026/2026-12-hp-comparison/summary.csv
+hp-2026-12-cisco-usb,hp-i9-10900,cisco-240,Cisco SATA SSD,240,USB 5 Gb/s UASP,2026-12-hp-comparison,completed_with_skips,2026/2026-12-hp-comparison/summary.csv
+hp-2026-12-cisco-sata,hp-i9-10900,cisco-240,Cisco SATA SSD,240,SATA 6 Gb/s,2026-12-hp-comparison,completed_with_skips_after_resume,2026/2026-12-hp-comparison/summary.csv
+hp-2026-12-innodisk-usb,hp-i9-10900,innodisk-64,Innodisk USB Drive 3ME,64,USB 5 Gb/s usb-storage,2026-12-hp-comparison,completed_with_skips_after_retry,2026/2026-12-hp-comparison/summary.csv
